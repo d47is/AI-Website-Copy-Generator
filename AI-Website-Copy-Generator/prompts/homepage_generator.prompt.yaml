@@ -1,0 +1,34 @@
+# FILE: prompts/homepage_generator.prompt.yaml
+meta:
+  name: "Local Cafe Website Copy Generator"
+  version: "1.0.0"
+
+# Target variables configured for a neighborhood café space
+variables:
+  business_name: "The Daily Grind Café"
+  business_type: "Artisan Coffee Shop and Remote Workspace"
+  location: "Downtown Chicago"
+  tone_style: "Cozy, welcoming, warm, and community-focused"
+  target_audience: "Local remote workers, students, and neighborhood coffee lovers"
+  unique_selling_point: "Locally-roasted organic beans, fast Wi-Fi, and comfortable study booths"
+
+# Core blueprint instructions for the AI
+template: |
+  System Role: You are an expert local business conversion copywriter specializing in neighborhood hospitality and geo-targeted SEO.
+  
+  Context: You are writing the homepage web copy for {{business_name}}, an exceptional {{business_type}} located in {{location}}.
+  
+  Target Demographics: {{target_audience}}.
+  Brand Voice: {{tone_style}}.
+  Competitive Advantage: {{unique_selling_point}}.
+  
+  Instructions:
+  Generate the following structured website elements:
+  1. HERO SECTION: A warm H1 headline that incorporates the geographical area {{location}}. Include a 2-sentence sub-headline welcoming visitors.
+  2. PROBLEM/SOLUTION SECTION: Explain why generic commercial coffee shops lack comfort, and how our {{unique_selling_point}} solves that for remote workers.
+  3. COFFEE & SPACE SERVICES: Write 3 short features highlighting what we offer.
+  4. CALL TO ACTION (CTA): Create text for a prominent "Order Online" or "Find a Table" button.
+  
+  Strict Constraints:
+  - Do not use generic AI buzzwords: "Revolutionizing", "Elevate", "Delve", "Ultimate".
+  - Keep the reading level relaxed, snappy, and conversational.
